@@ -57,3 +57,34 @@ Only **basic system and networking primitives** are used.
 ---
 
 ## 📂 Project Structure
+
+├── src/
+│ ├── server/ # Low-level TCP server implementation
+│ ├── parser/ # HTTP request parsing logic (request line, headers, body)
+│ ├── response/ # HTTP response construction and formatting
+│ └── utils/ # Helper and utility functions
+├── tests/ # Manual and automated test cases
+├── docs/ # HTTP protocol notes and references
+├── README.md
+└── LICENSE
+
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Basic understanding of networking concepts
+- A supported operating system (Linux, macOS, or Windows)
+- Compiler or interpreter for the chosen programming language
+
+### Clone the Repository
+```bash
+git clone https://github.com/your-username/http-parser-server-from-scratch.git
+cd http-parser-server-from-scratch
+
+### Run the Server
+
+# Example command (adjust based on implementation)
+./run_server
+
