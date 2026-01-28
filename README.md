@@ -57,16 +57,15 @@ Only **basic system and networking primitives** are used.
 ---
 
 ## 📂 Project Structure
-
 ├── src/
-│ ├── server/ # Low-level TCP server implementation
-│ ├── parser/ # HTTP request parsing logic (request line, headers, body)
-│ ├── response/ # HTTP response construction and formatting
-│ └── utils/ # Helper and utility functions
-├── tests/ # Manual and automated test cases
-├── docs/ # HTTP protocol notes and references
-├── README.md
-└── LICENSE
+│   ├── server/        # Low-level TCP socket server implementation
+│   ├── parser/        # HTTP request parsing (request line, headers, body)
+│   ├── response/      # HTTP response creation and formatting
+│   └── utils/         # Shared helper and utility functions
+├── tests/             # Test cases for parser and server components
+├── docs/              # HTTP protocol notes and technical references
+├── README.md          # Project documentation
+└── LICENSE            # License information
 
 
 ---
@@ -79,9 +78,14 @@ Only **basic system and networking primitives** are used.
 - Compiler or interpreter for the chosen programming language
 
 ### Clone the Repository
+
+---
+
 ```bash
 git clone https://github.com/your-username/http-parser-server-from-scratch.git
 cd http-parser-server-from-scratch
+
+---
 
 ### Run the Server
 
